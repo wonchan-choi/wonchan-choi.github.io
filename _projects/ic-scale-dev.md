@@ -3,7 +3,7 @@ layout: page
 title: Developing a Scale for Credibility Assessment on Interactive Web Platforms
 description: Funded by UWM to develop a psychometric scale to measure perceived credibility of online information created by anonymous users and GenAI bots on the web. 2023 ($2,451)
 img: assets/img/UWM-logo.png
-importance: 3
+importance: 4
 category: Past
 published: true
 ---

@@ -3,8 +3,8 @@ layout: page
 title: Validating an information credibility scale for social media and AI-generated content
 description: Funded by UWM to validate a scale for assessing the credibility of information produced by anonymous users on social media and by generative AI tools (e.g., ChatGPT). 2026 ($2,000)
 img: assets/img/UWM-logo.png
-importance: 2
-category: In-Progress
+importance: 1
+category: Past
 published: true
 ---
 
