@@ -214,6 +214,7 @@ html[data-theme-setting="light"] {
 /* Content links: blue underlined text (SKKU Light Green in dark mode), turning SKKU Orange on hover.
    Added so links stand out from body text (official colors: skku.edu/skku/about/symbol/symbol_01.do). */
 article a:not(.btn),
+article table.table a:not(.btn),
 .post-header .desc a,
 .news a {
   color: var(--global-link-color);
@@ -230,6 +231,7 @@ article .contact-icons a {
 }
 
 article a:not(.btn):hover,
+article table.table a:not(.btn):hover,
 .post-header .desc a:hover,
 .news a:hover {
   color: #ff6c0f;
