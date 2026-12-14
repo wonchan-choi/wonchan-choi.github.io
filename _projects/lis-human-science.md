@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Library and Information Science as a Human Science: Anchoring and Reconceptualizing Participant and Researcher Vulnerability in Research Practices"
-description: Funded by ALISE to examine participant and researcher vulnerability in library and information science research practices.
+description: Funded by ALISE to examine participant and researcher vulnerability in library and information science research practices. 2026–2027 ($5,000)
 importance: 1
 category: In-Progress
 published: true
@@ -13,10 +13,12 @@ This project approaches library and information science (LIS) as a human science
 
 <h2>Research Team</h2>
 
-- <b>Shengang Wang</b>, School of Library and Information Science, Simmons University, USA
-- <b>Naresh Agarwal</b>, School of Library and Information Science, Simmons University, USA
-- <b>Wonchan Choi</b>, Department of Library and Information Science, Sungkyunkwan University, Seoul, Korea
+- <b>Shengang Wang</b>, PI, School of Library and Information Science, Simmons University, USA
+- <b>Naresh Agarwal</b>, Co-PI, School of Library and Information Science, Simmons University, USA
+- <b>Wonchan Choi</b>, Co-PI, Department of Library and Information Science, Sungkyunkwan University, Seoul, Korea
 
 <h2>Funding Information</h2>
 
 - Program: Association for Library and Information Science Education (ALISE) Research Grant Competition
+- Period: 2026–2027
+- Funds $5,000

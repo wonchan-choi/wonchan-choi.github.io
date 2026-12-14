@@ -246,6 +246,11 @@ sections:
   groups:
   - heading: Research Grants
     entries:
+    - text: '**Co-PI**, Association for Library and Information Science Education (ALISE) Research Grant Competition'
+      sub:
+      - '*Library and Information Science as a Human Science: Anchoring and reconceptualizing participant and researcher vulnerability in research practices*'
+      - 'Total amount funded: $5,000 (with PI: Shengang Wang; Co-PI: Naresh Agarwal)'
+      date: 2026–2027
     - text: '**PI**, University of Wisconsin-Milwaukee Research Assistance Fund'
       sub:
       - '*Validating an information credibility for scale social media and AI-generated content*'
