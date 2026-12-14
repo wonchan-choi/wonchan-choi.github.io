@@ -256,3 +256,10 @@ article .contact-icons a:hover {
   color: var(--global-theme-color);
   text-decoration: none;
 }
+
+/* Project cards: smaller titles so long words fit inside the card */
+.projects .card .card-title {
+  font-size: 1.25rem;
+  line-height: 1.3;
+  overflow-wrap: break-word;
+}

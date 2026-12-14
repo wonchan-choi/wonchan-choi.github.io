@@ -2,6 +2,7 @@
 layout: page
 title: "Library and Information Science as a Human Science: Anchoring and Reconceptualizing Participant and Researcher Vulnerability in Research Practices"
 description: Funded by ALISE to examine participant and researcher vulnerability in library and information science research practices. 2026–2027 ($5,000)
+img: assets/img/ALISE-Logo.jpg
 importance: 1
 category: In-Progress
 published: true
