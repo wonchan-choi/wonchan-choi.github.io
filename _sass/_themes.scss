@@ -14,8 +14,7 @@
   --global-text-color-light: #{v.$grey-color};
   --global-theme-color: #124532; // SKKU Dark Green (Pantone 3435C)
   --global-hover-color: #124532;
-  --global-link-color: #0969da; // menu and content links; buttons and headings keep the theme color
-  --global-link-hover-color: #0a3069;
+  --global-link-color: #0969da; // content links and the menu's hover underline; buttons and headings keep the theme color
   --global-hover-text-color: #{v.$white-color};
   --global-footer-bg-color: #{v.$grey-color-dark};
   --global-footer-text-color: #{v.$grey-color-light};
@@ -87,7 +86,6 @@ html[data-theme="dark"] {
   --global-theme-color: #8dc63f; // SKKU Light Green (Pantone 367C), readable on the dark background
   --global-hover-color: #8dc63f;
   --global-link-color: #8dc63f;
-  --global-link-hover-color: #c5e39b;
   --global-hover-text-color: #{v.$grey-color-dark}; // dark text on the light green hover background
   --global-footer-bg-color: #{v.$grey-color-light};
   --global-footer-text-color: #{v.$grey-color-dark};
@@ -213,15 +211,19 @@ html[data-theme-setting="light"] {
   color: var(--global-theme-color);
 }
 
-/* Links: blue (SKKU Light Green in dark mode), shifting to a darker shade (lighter in dark mode) on hover.
-   Added so links stand out from body text. "table.table" and "#navbar" are needed to outrank al_folio_core. */
+/* Content links: blue (SKKU Light Green in dark mode) so they stand out from body text, underlined on hover.
+   Menu links: text color, with the same underline on hover.
+   "table.table" and "#navbar" are needed to outrank al_folio_core. */
 article a:not(.btn),
 article table.table a:not(.btn),
 .post-header .desc a,
-.news a,
-#navbar .nav-item .nav-link {
+.news a {
   color: var(--global-link-color);
   text-decoration: none;
+}
+
+#navbar .nav-item .nav-link {
+  color: var(--global-text-color);
 }
 
 article a:not(.btn):hover,
@@ -229,16 +231,27 @@ article table.table a:not(.btn):hover,
 .post-header .desc a:hover,
 .news a:hover,
 #navbar .nav-item .nav-link:hover {
-  color: var(--global-link-hover-color);
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-color: var(--global-link-color);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
 }
 
-/* Current page in the menu: bolder, since every menu link is now the same color */
+article a:not(.btn):hover,
+article table.table a:not(.btn):hover,
+.post-header .desc a:hover,
+.news a:hover {
+  color: var(--global-link-color);
+}
+
+/* Current page in the menu: bolder, since every menu link is the same color */
 #navbar .nav-item.active > .nav-link {
   font-weight: 500;
 }
 
-/* Social icons at the bottom of the About page keep the theme color */
-article .contact-icons a {
+/* Social icons at the bottom of the About page keep the theme color and no underline */
+article .contact-icons a,
+article .contact-icons a:hover {
   color: var(--global-theme-color);
+  text-decoration: none;
 }
