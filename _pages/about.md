@@ -31,4 +31,3 @@ My [current projects](https://wonchan-choi.github.io/projects/) focus on:
 
 * **A framework for generative AI (GenAI) literacy and an associated toolkit** to support the creation of educational materials and programs that help college students engage effectively and ethically with GenAI tools in higher education.
 * **A scale to assess the credibility of online information** in increasingly complex digital environments, where content is often produced by anonymous users and AI bots.
-* **Design guidelines for mobile digital libraries** to improve accessibility and usability for blind and visually impaired users.
