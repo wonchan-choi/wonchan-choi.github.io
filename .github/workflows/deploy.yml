@@ -103,6 +103,13 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      # al_folio_core 1.0.12 ignores local _sass files when versioning main.css, so
+      # browsers kept serving old styles. Version it by its final content instead.
+      - name: Version main.css by content 🔖
+        run: |
+          hash=$(md5sum _site/assets/css/main.css | cut -d' ' -f1)
+          find _site -name '*.html' -exec sed -i -E "s#(assets/css/main\.css\?v=)[a-z0-9]+#\1${hash}#g" {} +
+          grep -q "assets/css/main.css?v=${hash}" _site/index.html
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
