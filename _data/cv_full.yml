@@ -1,20 +1,25 @@
-# Full CV content rendered by _pages/cv.md. Transcribed from assets/pdf/Choi-CV.pdf.
+# Full CV content rendered by _pages/cv.html. Keep in sync with assets/pdf/Choi-CV.pdf (source: the latest Choi_CV_*.docx).
 # Each item: text (markdown), optional tag ([J22]), sub (extra lines), note (award line), date (right column).
 name: Wonchan Choi
 contact:
-- School of Information Studies
-- University of Wisconsin-Milwaukee
-- PO Box 413, Milwaukee, WI 53201-0413, USA
-email: wchoi@uwm.edu
-phone: +1 414-251-5753
+- Department of Library and Information Science (iSchool)
+- Sungkyunkwan University
+- 600th Anniversary Building, Room 10422
+- 25-2, Sungkyunkwan-ro, Jongno-gu, Seoul 03063, Korea
+email: wonchanchoi@skku.edu
+phone: +82-2-760-0327
 sections:
 - title: Academic Appointments
   groups:
   - entries:
+    - text: '**Associate Professor**, Department of Library and Information Science (iSchool)'
+      sub:
+      - Sungkyunkwan University, Seoul, Korea
+      date: 2026–present
     - text: '**Associate Professor**, School of Information Studies'
       sub:
       - University of Wisconsin-Milwaukee, Milwaukee, WI, USA
-      date: 2024–present
+      date: 2024–2026
     - text: '**Assistant Professor**, School of Information Studies'
       sub:
       - University of Wisconsin-Milwaukee, Milwaukee, WI, USA
@@ -59,6 +64,8 @@ sections:
   - intro: '**Research Interests:** Generative artificial intelligence (GenAI) literacy; credibility assessment of user- and AI-generated information; usability and accessibility of information retrieval systems for disadvantaged user groups'
   - heading: Articles in Peer-Reviewed Journals
     entries:
+    - text: Xie, I., Choi, W., Hong, B. H., Cudjoe, E. K., Acheampong, E., & Wang, S. (2026). Blind and visually impaired users’ acceptance of digital libraries in the mobile environment. *Journal of Librarianship and Information Science*. Advance online publication.
+      tag: J23
     - text: 'Choi, W., & Lee, H. S. (2026). Perceived importance and predictive power: Key criteria for judging information credibility on social Q&A platforms. *The Electronic Library, 44*(2), 361–380.'
       tag: J22
     - text: 'Xie, I., Choi, W., Lee, H. S., Hong, B. H., & Wang, S. (2026). Investigating the interactions between individuals with disabilities and information retrieval systems: A review of help-seeking situations, search tactics, and design recommendations. *Journal of the Association for Information Science and Technology, 77*(1), 62–91.'
@@ -157,6 +164,10 @@ sections:
       tag: C2
     - text: 'Choi, W. (2012). Senior citizens’ credibility assessment of online health information: A proposal of a mixed methods study. *Proceedings of the 2012 iConference*, 620–622.'
       tag: C1
+  - heading: Research Datasets
+    entries:
+    - text: 'Xie, I., & Choi, W. (2026). [Universal accessibility and usability of digital libraries in the mobile environment: Developing design guidelines to support blind and visually impaired users](https://minds.wisc.edu/items/986bae9e-557e-4154-ac7a-e362da33100b) [Data set]. MINDS@UW, University of Wisconsin.'
+      tag: D1
   - heading: Presentations at Academic & Professional Conferences
     entries:
     - text: 'Choi, W. (2025, November). *College students’ credibility assessments of GenAI-generated information for academic tasks: An interview study* [Paper presentation]. The Association for Information Science & Technology SIG AI Symposium 2025, Arlington, VA, USA.'
