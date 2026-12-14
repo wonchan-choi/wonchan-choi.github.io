@@ -212,7 +212,7 @@ html[data-theme-setting="light"] {
 }
 
 /* Content links: blue (SKKU Light Green in dark mode) so they stand out from body text, underlined on hover.
-   Menu links: text color, with the same underline on hover.
+   Menu links: text color (link color for the current page), with the same underline on hover.
    "table.table" and "#navbar" are needed to outrank al_folio_core. */
 article a:not(.btn),
 article table.table a:not(.btn),
@@ -244,8 +244,9 @@ article table.table a:not(.btn):hover,
   color: var(--global-link-color);
 }
 
-/* Current page in the menu: bolder, since every menu link is the same color */
+/* Current page in the menu */
 #navbar .nav-item.active > .nav-link {
+  color: var(--global-link-color);
   font-weight: 500;
 }
 
