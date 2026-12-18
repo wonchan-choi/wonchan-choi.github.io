@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% comment %} Local override of al_folio_core's _layouts/about.liquid (gem v1.0.12): section headings in sentence case, the old site's profile styling, news icons, a Moments photo strip, and a phone style for the address under the photo. {% endcomment %}
+{% comment %} Local override of al_folio_core's _layouts/about.liquid (gem v1.0.12): section headings in sentence case, the old site's profile styling, News after Selected publications, a Moments photo strip, and a phone style for the address under the photo. {% endcomment %}
 
 <style>
   .profile .more-info { font-family: Calibri, sans-serif; font-size: 1rem; line-height: 1.3; }
@@ -29,17 +29,6 @@ layout: default
     }
   }
 
-  /* News: a small icon for each kind of news (set with `icon:` in each _news post) */
-  .news .news-row { display: flex; align-items: flex-start; gap: 0.6rem; }
-  .news .news-icon {
-    flex: none; display: inline-flex; align-items: center; justify-content: center;
-    width: 1.6rem; height: 1.6rem; margin-top: 0.05rem; border-radius: 50%;
-    font-size: 0.72rem; color: #fff; background: #6c7a72;
-  }
-  .news .news-icon-award { background: #ff6c0f; }  /* SKKU Orange */
-  .news .news-icon-paper { background: #124532; }  /* SKKU Dark Green */
-  .news .news-icon-talk { background: #5b8f2a; }   /* darker SKKU Yellow-Green */
-  .news .news-icon-career { background: #072a60; } /* SKKU Blue */
 
   /* Moments: photo strip (set with `moments:` in _pages/about.md) */
   .moments { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 0.6rem; margin-bottom: 1.5rem; }
@@ -97,55 +86,6 @@ layout: default
 
     <div class="clearfix">{{ content }}</div>
 
-    <!-- News -->
-    {% if page.announcements and page.announcements.enabled %}
-      <h2>News</h2>
-      {% comment %} Same table as al_folio_core's _includes/news.liquid, plus an icon per item. {% endcomment %}
-      <div class="news">
-        {% assign news_size = site.news | size %}
-        <div
-          class="table-responsive"
-          {% if page.announcements.scrollable and news_size > 3 %}
-            style="max-height: 60vw"
-          {% endif %}
-        >
-          <table class="table table-sm table-borderless">
-            {% assign news = site.news | reverse %}
-            {% assign news_limit = page.announcements.limit | default: news_size %}
-            {% for item in news limit: news_limit %}
-              {% case item.icon %}
-                {% when 'award' %}
-                  {% assign news_icon = 'fa-trophy' %}
-                {% when 'paper' %}
-                  {% assign news_icon = 'fa-file-lines' %}
-                {% when 'talk' %}
-                  {% assign news_icon = 'fa-person-chalkboard' %}
-                {% when 'career' %}
-                  {% assign news_icon = 'fa-briefcase' %}
-                {% else %}
-                  {% assign news_icon = 'fa-bullhorn' %}
-              {% endcase %}
-              <tr>
-                <th scope="row" style="width: 20%">{{ item.date | date: '%b %d, %Y' }}</th>
-                <td>
-                  <div class="news-row">
-                    <span class="news-icon news-icon-{{ item.icon | default: 'other' }}" aria-hidden="true"><i class="fa-solid {{ news_icon }}"></i></span>
-                    <span>
-                      {% if item.inline %}
-                        {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
-                      {% else %}
-                        <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
-                      {% endif %}
-                    </span>
-                  </div>
-                </td>
-              </tr>
-            {% endfor %}
-          </table>
-        </div>
-      </div>
-    {% endif %}
-
     <!-- Selected papers -->
     {% if page.selected_papers %}
       <h2>
@@ -153,6 +93,12 @@ layout: default
         <a href="{{ '/publications/' | relative_url }}" style="font-size: 0.6em; font-weight: normal;">(see all)</a>
       </h2>
       {% include selected_papers.liquid %}
+    {% endif %}
+
+    <!-- News -->
+    {% if page.announcements and page.announcements.enabled %}
+      <h2>News</h2>
+      {% include news.liquid limit=true %}
     {% endif %}
 
     <!-- Moments -->

@@ -263,3 +263,25 @@ article .contact-icons a:hover {
   line-height: 1.3;
   overflow-wrap: break-word;
 }
+
+/* Phones: keep publication thumbnails small and beside the citation, as on wider screens
+   (the theme otherwise stacks them full width above each citation below 576px). */
+@media (max-width: 575.98px) {
+  .publications ol.bibliography li .row {
+    flex-wrap: nowrap;
+  }
+  .publications ol.bibliography li .row > .abbr {
+    flex: 0 0 96px;
+    max-width: 96px;
+    padding-right: 0;
+  }
+  .publications ol.bibliography li .row > .abbr abbr {
+    font-size: 0.62rem;
+    white-space: normal;
+  }
+  .publications ol.bibliography li .row > .col-sm-8 {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding-left: 12px;
+  }
+}
