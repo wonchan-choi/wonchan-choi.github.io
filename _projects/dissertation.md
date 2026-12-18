@@ -3,7 +3,7 @@ layout: page
 title: A New Framework of Web Credibility Assessment and an Exploratory Study of Older Adults' Information Behavior on the Web
 description: Doctoral dissertation research funded by FSU to develop a new framework of web credibility assessment and explore older adults' information behavior on the web. 2014 ($750)
 img: assets/img/FSU-seal.png
-importance: 8
+importance: 9
 category: Past
 published: true
 ---

@@ -285,3 +285,10 @@ article .contact-icons a:hover {
     padding-left: 12px;
   }
 }
+
+/* Publication videos (the Video button): full width, 16:9, instead of a tiny default iframe */
+.publications ol.bibliography li .abstract iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
