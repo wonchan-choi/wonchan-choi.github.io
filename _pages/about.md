@@ -21,6 +21,17 @@ announcements:
   scrollable: false # adds a vertical scroll bar if there are more than 3 news items
   limit: 10 # leave blank to include all the news in the `_news` folder
 
+moments: # photo strip near the bottom of the page; `news` links each photo to that news post (its file name without .md)
+  - image: 2025-ASIST-BestSIGAIPaper-CloseShot.jpg
+    caption: SIG AI Best Published Paper · ASIS&amp;T 2025
+    news: "2025-11-14"
+  - image: 2024-ASIST-DistMem.jpg
+    caption: ASIS&amp;T Distinguished Member · Calgary 2024
+    news: "2024-10-28"
+  - image: ASIST-Top10.jpg
+    caption: Top 10% most-viewed paper · Proc. ASIS&amp;T 2023
+    news: "2025-04-16"
+
 ---
 
 I am an associate professor in the Department of Library and Information Science ([iSchool](https://lis.skku.edu/eng_lis/index.do)) at [Sungkyunkwan University](https://eng.skku.edu/eng/index.do). Previously, I was an associate professor in the [School of Information Studies](https://uwm.edu/informationstudies/) at the [University of Wisconsin-Milwaukee](https://uwm.edu/).
