@@ -19,7 +19,7 @@ social: true # includes social icons at the bottom of the page
 announcements:
   enabled: true # includes a list of news items
   scrollable: false # adds a vertical scroll bar if there are more than 3 news items
-  limit: 10 # leave blank to include all the news in the `_news` folder
+  limit: 5 # leave blank to include all the news in the `_news` folder
 
 moments: # photo strip near the bottom of the page; `news` links each photo to that news post (its file name without .md)
   - image: 2025-ASIST-BestSIGAIPaper-CloseShot.jpg
