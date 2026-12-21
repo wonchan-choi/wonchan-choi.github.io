@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Associate Professor, <a href='https://lis.skku.edu/eng_lis/index.do'>iSchool</a>, Sungkyunkwan University
+subtitle: Associate Professor, iSchool, Sungkyunkwan University
 
 profile:
   align: right
@@ -10,8 +10,9 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>600th Anniversary Hall, Room 10422</p>
-    <p>25-2, Sungkyunkwan-ro, Jongno-gu</p>
+    <p>25-2 Sungkyunkwan-ro, Jongno-gu</p>
     <p>Seoul, Korea</p>
+    <p><a href="mailto:wonchanchoi@skku.edu">wonchanchoi@skku.edu</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
