@@ -30,6 +30,13 @@
   }
 
 
+  /* News: same first-column width as Selected publications (a col-sm-2 thumbnail), so both text columns start at the same point */
+  @media (min-width: 576px) {
+    .news tr { display: flex; }
+    .news th { flex: 0 0 calc((100% + 30px) / 6); padding-left: 0; padding-right: 0.3rem; }
+    .news td { flex: 1; min-width: 0; padding-left: 0; }
+  }
+
   /* Moments: photo strip (set with `moments:` in _pages/about.md) */
   .moments { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 0.6rem; margin-bottom: 1.5rem; }
   .moments a.moment {
