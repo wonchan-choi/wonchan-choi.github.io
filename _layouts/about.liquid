@@ -22,11 +22,16 @@ layout: default
       color: var(--global-text-color-light);
     }
     .profile .more-info p { display: block; }
-    .profile .more-info p:first-child::before {
+    .profile .more-info p:first-child::before,
+    .profile .more-info a[href^="mailto:"]::before {
       content: "\f3c5"; /* Font Awesome map pin */
       font: var(--fa-font-solid);
       color: var(--global-theme-color);
       margin-right: 0.4rem;
+    }
+    .profile .more-info a[href^="mailto:"]::before {
+      content: "\f0e0"; /* Font Awesome envelope */
+      display: inline-block; /* keeps the link's hover underline off the icon */
     }
   }
 
