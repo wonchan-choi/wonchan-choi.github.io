@@ -6,7 +6,7 @@ subtitle: Associate Professor, iSchool, Sungkyunkwan University
 
 profile:
   align: right
-  image: prof-pic-2026-12-30-crop.jpg # previous photo: prof-pic-2026-12-30.jpeg
+  image: prof-pic-2026-12-31.jpeg # previous photo: prof-pic-2026-12-30-crop.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>600th Anniversary Hall, Room 10422</p>
